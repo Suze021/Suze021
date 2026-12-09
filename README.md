@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:6495ED&height=200&section=header&text=Guilherme%20Oliveira&fontColor=ffffff&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%C2%B7%20Rio%20de%20Janeiro,%20Brasil&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:6495ED&height=200&section=header&text=Guilherme%20Oliveira&fontColor=ffffff&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20e%20Backend%20%7C%20Goi%C3%A2nia,%20Brasil&descAlignY=58&descSize=18"/>
 
 <!-- ===================== TYPING ===================== -->
 <p align="center">
   <a href="https://github.com/Suze021">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=1E90FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Guilherme+%F0%9F%91%8B;Desenvolvedor+Full-Stack;Tecn%C3%B3logo+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=1E90FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full-Stack+e+Backend;Node.js+%7C+TypeScript+%7C+React+%7C+PostgreSQL;SaaS+multi-tenant%2C+pagamentos+e+automa%C3%A7%C3%A3o" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,10 +12,11 @@
 <h3 align="center">🧭 Sobre mim</h3>
 
 <p align="center">
-  💻 Desenvolvedor Full-Stack apaixonado por construir coisas para a web<br/>
-  🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas<br/>
-  🌎 Rio de Janeiro, Brasil &nbsp;·&nbsp; 🗣️ Português / English<br/>
-  🌱 Atualmente me aprofundando em <b>TypeScript</b>, <b>Next.js</b> e <b>Node.js</b>
+  Desenvolvedor full-stack, mais forte no backend em Node.js e TypeScript.<br/>
+  Trabalho num SaaS multi-tenant de faturamento de energia solar (cerca de 40 empresas e 3 mil unidades consumidoras):<br/>
+  motor de cálculo, robôs de coleta com Playwright, extração de faturas em Python e cobrança com Pix, boleto e Pix Automático.<br/>
+  Uso IA no dia a dia com servidores MCP e LLMs.<br/>
+  Goiânia, Brasil | Português nativo, inglês técnico
 </p>
 
 <br/>
@@ -33,7 +34,7 @@
 <p align="center">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
@@ -86,8 +87,11 @@
 <h3 align="center">📫 Onde me encontrar</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/guilherme-de-oliveira-rocha-04aa371a1/" target="_blank">
+  <a href="https://www.linkedin.com/in/guilherme-oliveira-rocha-dev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://docktools.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-docktools.dev-111111?style=for-the-badge" alt="Portfólio" />
   </a>
   <a href="https://www.instagram.com/dev_guigui/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
